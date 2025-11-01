@@ -2,6 +2,10 @@
 
 A modern, interactive, and responsive weather analytics app built on React, TypeScript, Vite, Tailwind CSS, Redux Toolkit, and Recharts. It provides live conditions, forecasts, historical-style trends derived from forecast windows, and engaging visualizations.
 
+LIVE LINK-https://weatherproplus.netlify.app/
+
+API KEY-577fb664142b54219dace89fd726c204
+
 ## Features
 
 - Dashboard of favorite cities with live summary cards (auto-refresh every 60s)
